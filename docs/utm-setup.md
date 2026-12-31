@@ -79,7 +79,7 @@ After Ubuntu boots:
 
 ```bash
 # Run the DevDash setup script
-curl -fsSL https://raw.githubusercontent.com/devdash-project/devdash-dev-setup/main/setup-vm.sh | bash
+curl -fsSL https://raw.githubusercontent.com/buildsheet-works/devdash-dev-setup/main/setup-vm.sh | bash
 
 # Reboot to start graphical desktop
 sudo reboot

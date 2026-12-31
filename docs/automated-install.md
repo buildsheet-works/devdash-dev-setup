@@ -30,7 +30,7 @@ packages:
 runcmd:
   - |
     # Download and run DevDash setup as the dev user
-    su - dev -c 'curl -fsSL https://raw.githubusercontent.com/devdash-project/devdash-dev-setup/main/setup-vm.sh | bash'
+    su - dev -c 'curl -fsSL https://raw.githubusercontent.com/buildsheet-works/devdash-dev-setup/main/setup-vm.sh | bash'
     # Reboot to start graphical desktop
     reboot
 EOF
@@ -84,7 +84,7 @@ autoinstall:
     - |
       curtin in-target --target=/target -- bash -c '
         mkdir -p /home/dev/devdash-setup
-        curl -fsSL https://raw.githubusercontent.com/devdash-project/devdash-dev-setup/main/setup-vm.sh -o /home/dev/devdash-setup/setup-vm.sh
+        curl -fsSL https://raw.githubusercontent.com/buildsheet-works/devdash-dev-setup/main/setup-vm.sh -o /home/dev/devdash-setup/setup-vm.sh
         chmod +x /home/dev/devdash-setup/setup-vm.sh
         chown -R dev:dev /home/dev/devdash-setup
         echo "Run ~/devdash-setup/setup-vm.sh after first login" > /home/dev/README
@@ -97,7 +97,7 @@ autoinstall:
 1. Boot from Ubuntu Server ISO
 2. At GRUB menu, edit boot entry and add:
    ```
-   autoinstall ds=nocloud-net;s=https://raw.githubusercontent.com/devdash-project/devdash-dev-setup/main/autoinstall/
+   autoinstall ds=nocloud-net;s=https://raw.githubusercontent.com/buildsheet-works/devdash-dev-setup/main/autoinstall/
    ```
 3. Installation proceeds automatically
 
