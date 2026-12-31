@@ -3,7 +3,7 @@
 # setup-vm.sh
 # Sets up a fresh Ubuntu 24.04 Server VM for DevDash development
 #
-# Usage: curl -fsSL https://raw.githubusercontent.com/devdash-project/devdash-dev-setup/main/setup-vm.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/buildsheet-works/devdash-dev-setup/main/setup-vm.sh | bash
 #    or: ./setup-vm.sh
 #
 # Prerequisites:
@@ -288,7 +288,7 @@ echo "  - Python venv with haltech-mock at ~/.venv/devdash"
 echo "  - X11 tools for MCP server (wmctrl, imagemagick)"
 echo ""
 echo "For qml-gauges (requires Qt 6.10+):"
-echo "  See: https://github.com/devdash-project/devdash-dev-setup/blob/main/docs/qt-6.10-setup.md"
+echo "  See: https://github.com/buildsheet-works/devdash-dev-setup/blob/main/docs/qt-6.10-setup.md"
 echo ""
 echo "Shared folder: /mnt/projects (symlinked to ~/Projects)"
 echo ""
@@ -301,5 +301,5 @@ echo "     - ip link show vcan0"
 echo "     - ls ~/Projects"
 echo ""
 echo "DevDash projects:"
-echo "  https://github.com/devdash-project"
+echo "  https://github.com/buildsheet-works"
 echo ""
